@@ -9,4 +9,4 @@ XFactor Albania music procuction/audio post-production since 2023 (XFactor Alban
 XFactor Albania official youtube page: 
 https://www.youtube.com/@xfactoralbania
 
-Radio commercials and CKE RREFE Radio Show included as files below.
+Radio commercials and CKE RREFE Radio Show  files attached inside this repository.
